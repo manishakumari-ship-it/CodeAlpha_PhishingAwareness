@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhishShield - Cybersecurity Awareness Platform</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ================= LOADING SCREEN ================= -->
+
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <div class="scanner-line"></div>
+      <h1>PHISHSHIELD</h1>
+      <p id="loading-text">Initializing Security Protocol...</p>
+    </div>
+  </div>
+
+
+  <!-- ================= BACKGROUND EFFECTS ================= -->
+
+  <div class="bg-grid"></div>
+  <div class="glow glow1"></div>
+  <div class="glow glow2"></div>
+
+
+  <!-- ================= NAVBAR ================= -->
+
+  <header>
+    <nav class="navbar">
+
+      <div class="logo">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>PhishShield</span>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#emails">Email Scams</a></li>
+        <li><a href="#websites">Fake Websites</a></li>
+        <li><a href="#social">Social Engineering</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#tips">Safety Tips</a></li>
+      </ul>
+
+      <div class="menu-btn" id="menuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+    </nav>
+  </header>
+
+
+  <!-- ================= HERO SECTION ================= -->
+
+  <section class="hero" id="home">
+
+    <div class="hero-left">
+
+      <div class="warning-badge">
+        ⚠ Real-Time Cyber Threat Awareness
+      </div>
+
+      <h1>
+        Think Before <br>
+        You Click.
+      </h1>
+
+      <p>
+        Learn how phishing attacks, fake websites, and social engineering scams steal personal data — and how to defend yourself like a cybersecurity professional.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#quiz" class="primary-btn">Start Learning</a>
+        <a href="#websites" class="secondary-btn">Scan Threats</a>
+      </div>
+
+      <div class="hero-stats">
+
+        <div class="stat-card">
+          <h2>94%</h2>
+          <span>Cyber Attacks Start With Phishing</span>
+        </div>
+
+        <div class="stat-card">
+          <h2>24/7</h2>
+          <span>Threat Monitoring Awareness</span>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="hero-right">
+
+      <div class="dashboard-card">
+
+        <div class="dashboard-top">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+
+        <div class="dashboard-content">
+
+          <div class="alert-box danger">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <p>Suspicious Login Attempt Detected</p>
+          </div>
+
+          <div class="alert-box safe">
+            <i class="fa-solid fa-shield"></i>
+            <p>Firewall Security Active</p>
+          </div>
+
+          <div class="scan-box">
+            <div class="scan-line"></div>
+            <p>Scanning phishing threats...</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= PHISHING EMAIL SECTION ================= -->
+
+  <section class="email-section" id="emails">
+
+    <div class="section-title">
+      <h2>Phishing Email Awareness</h2>
+      <p>Learn how scammers manipulate victims through fake emails.</p>
+    </div>
+
+
+    <div class="email-container">
+
+      <div class="email-card">
+
+        <div class="email-header">
+          <h3>⚠ Fake Banking Email</h3>
+          <span>Suspicious</span>
+        </div>
+
+        <div class="email-content">
+
+          <p><strong>From:</strong> support-banksecure@gmail.com</p>
+          <p><strong>Subject:</strong> Urgent Account Verification Required</p>
+
+          <div class="red-flag">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            Fake sender address detected.
+          </div>
+
+          <div class="red-flag">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            Urgency language used.
+          </div>
+
+          <div class="red-flag">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            Suspicious login link included.
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="email-card safe-card">
+
+        <div class="email-header">
+          <h3>✅ Safe Verified Email</h3>
+          <span>Safe</span>
+        </div>
+
+        <div class="email-content">
+
+          <p><strong>From:</strong> support@yourbank.com</p>
+          <p><strong>Subject:</strong> Monthly Statement Available</p>
+
+          <div class="safe-flag">
+            <i class="fa-solid fa-circle-check"></i>
+            Verified official domain.
+          </div>
+
+          <div class="safe-flag">
+            <i class="fa-solid fa-circle-check"></i>
+            No urgency manipulation.
+          </div>
+
+          <div class="safe-flag">
+            <i class="fa-solid fa-circle-check"></i>
+            Professional formatting.
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= URL CHECKER ================= -->
+
+  <section class="url-section" id="websites">
+
+    <div class="section-title">
+      <h2>Fake Website Detection</h2>
+      <p>Analyze suspicious phishing URLs and identify spoofed websites.</p>
+    </div>
+
+
+    <div class="url-box">
+
+      <input type="text" id="urlInput" placeholder="Enter suspicious URL...">
+
+      <button onclick="checkURL()">
+        Scan URL
+      </button>
+
+    </div>
+
+
+    <div class="url-result" id="urlResult">
+      Waiting for analysis...
+    </div>
+
+
+    <div class="website-cards">
+
+      <div class="website-card fake-site">
+        <h3>⚠ Fake Website</h3>
+        <p>https://paypaI-login-security.com</p>
+        <span>Uses spelling tricks & fake domain.</span>
+      </div>
+
+
+      <div class="website-card real-site">
+        <h3>✅ Real Website</h3>
+        <p>https://paypal.com</p>
+        <span>Official secure domain with HTTPS.</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= SOCIAL ENGINEERING ================= -->
+
+  <section class="social-section" id="social">
+
+    <div class="section-title">
+      <h2>Social Engineering Awareness</h2>
+      <p>Scammers manipulate emotions and trust to steal information.</p>
+    </div>
+
+
+    <div class="social-grid">
+
+      <div class="flip-card">
+        <div class="flip-inner">
+
+          <div class="flip-front">
+            <i class="fa-solid fa-user-secret"></i>
+            <h3>Impersonation Scam</h3>
+          </div>
+
+          <div class="flip-back">
+            <p>
+              Attackers pretend to be trusted organizations or people to steal sensitive information.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div class="flip-card">
+        <div class="flip-inner">
+
+          <div class="flip-front">
+            <i class="fa-solid fa-headset"></i>
+            <h3>Tech Support Scam</h3>
+          </div>
+
+          <div class="flip-back">
+            <p>
+              Fake support agents trick users into giving remote device access.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div class="flip-card">
+        <div class="flip-inner">
+
+          <div class="flip-front">
+            <i class="fa-solid fa-gift"></i>
+            <h3>Giveaway Scam</h3>
+          </div>
+
+          <div class="flip-back">
+            <p>
+              Scammers lure victims using fake rewards, prizes, or cryptocurrency giveaways.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= QUIZ SECTION ================= -->
+
+  <section class="quiz-section" id="quiz">
+
+    <div class="section-title">
+      <h2>Cybersecurity Awareness Quiz</h2>
+      <p>Test your phishing detection knowledge.</p>
+    </div>
+
+
+    <div class="quiz-box">
+
+      <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+      </div>
+
+
+      <h3 id="question">
+        Loading Question...
+      </h3>
+
+
+      <div class="options" id="options">
+      </div>
+
+
+      <button class="next-btn" id="nextBtn">
+        Next Question
+      </button>
+
+
+      <div class="score-box" id="scoreBox">
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= SAFETY TIPS ================= -->
+
+  <section class="tips-section" id="tips">
+
+    <div class="section-title">
+      <h2>Cybersecurity Safety Tips</h2>
+      <p>Protect yourself from online scams and phishing attacks.</p>
+    </div>
+
+
+    <div class="tips-grid">
+
+      <div class="tip-card">
+        <i class="fa-solid fa-lock"></i>
+        <h3>Use Strong Passwords</h3>
+        <p>Create unique passwords with symbols and numbers.</p>
+      </div>
+
+
+      <div class="tip-card">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>Enable 2FA</h3>
+        <p>Add two-factor authentication for extra security.</p>
+      </div>
+
+
+      <div class="tip-card">
+        <i class="fa-solid fa-envelope-circle-check"></i>
+        <h3>Verify Emails</h3>
+        <p>Check sender domains carefully before clicking links.</p>
+      </div>
+
+
+      <div class="tip-card">
+        <i class="fa-solid fa-download"></i>
+        <h3>Avoid Unsafe Downloads</h3>
+        <p>Download software only from trusted websites.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= REPORT FORM ================= -->
+
+  <section class="report-section">
+
+    <div class="section-title">
+      <h2>Report Phishing</h2>
+      <p>Simulate reporting suspicious cyber activity.</p>
+    </div>
+
+
+    <form class="report-form">
+
+      <input type="text" placeholder="Suspicious Email Address">
+
+      <input type="text" placeholder="Suspicious URL">
+
+      <textarea placeholder="Describe the suspicious activity..."></textarea>
+
+      <button type="submit">
+        Submit Report
+      </button>
+
+    </form>
+
+  </section>
+
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer>
+    <p>
+      © 2026 PhishShield | Cybersecurity Awareness Interactive Platform
+    </p>
+  </footer>
+
+
+  <!-- ================= JS FILES ================= -->
+
+  <script src="script.js"></script>
+  <script type="module" src="firebase.js"></script>
+
+</body>
+</html>
